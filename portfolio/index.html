@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>Zyead Ashraf portfolio</title>
+<title>Ziad Ashraf portfolio</title>
 <meta name="claude:search" content="A video editor and AI engineer's personal portfolio in English, with a button that switches the whole page to Arabic. A large cut-out portrait stands on a bright blue field, above a mosaic of seven titled tiles, most with cover photos, for podcasts, ads and event coverage that open on Facebook, then contact details. Also called a showreel page or personal website.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;800&display=swap">
@@ -80,14 +80,14 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <body>
 <header class="hero">
  <div class="in">
-  <nav><b data-t="name">Zyead Ashraf</b><div><a href="#work" data-t="work">Videos</a><a href="#me" data-t="nav">Contact</a><button id="lang" type="button" lang="ar">العربية</button></div></nav>
+  <nav><b data-t="name">Ziad Ashraf</b><div><a href="#work" data-t="work">Videos</a><a href="#me" data-t="nav">Contact</a><button id="lang" type="button" lang="ar">العربية</button></div></nav>
   <div class="stage">
    <div class="say">
-    <h1 data-t="h1">I’m Zyead Ashraf, and this is my&nbsp;work</h1>
+    <h1 data-t="h1">I’m Ziad Ashraf, and this is my&nbsp;work</h1>
     <p data-t="intro">Video editor and AI engineer. I edit podcasts, ads and event coverage. Pick any video and it opens on Facebook.</p>
     <a class="go" href="#work"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><span data-t="go">Watch my work</span></a>
    </div>
-   <div class="pic"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><img src="me.webp" id="me-pic" alt="Zyead Ashraf in a black suit, white shirt and glasses"></div>
+   <div class="pic"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><img src="me.webp" id="me-pic" alt="Ziad Ashraf in a black suit, white shirt and glasses"></div>
   </div>
  </div>
 </header>
@@ -100,14 +100,14 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
  <section id="me"><div class="in">
   <h2 data-t="contact">Get in touch</h2>
   <dl>
-   <div><dt data-t="lname">Name</dt><dd data-t="name">Zyead Ashraf</dd></div>
+   <div><dt data-t="lname">Name</dt><dd data-t="name">Ziad Ashraf</dd></div>
    <div><dt data-t="lrole">Role</dt><dd data-t="role">Video editor and AI engineer</dd></div>
    <div><dt data-t="lwa">WhatsApp</dt><dd><a href="https://wa.me/201125663445" target="_blank" rel="noopener" dir="ltr">01125663445</a></dd></div>
    <div><dt data-t="lmail">Email</dt><dd><a href="mailto:ziadss720@gmail.com" dir="ltr">ziadss720@gmail.com</a></dd></div>
   </dl>
  </div></section>
 </main>
-<footer><div class="in"><span data-t="title">Zyead Ashraf portfolio</span><a href="#work" data-t="back">Back to the videos</a></div></footer>
+<footer><div class="in"><span data-t="title">Ziad Ashraf portfolio</span><a href="#work" data-t="back">Back to the videos</a></div></footer>
 <script>
 {
 // t: title [English, Arabic], k: type and client [English, Arabic], u: link, c: tile style, i: cover
@@ -129,14 +129,14 @@ const ar={
  note:'سبع أعمال، وكل واحد منهم بيفتح من صفحة صاحبه. أعداد المشاهدات من فيسبوك في ديسمبر 2026.',
  contact:'بياناتي والتواصل',lname:'الاسم',lrole:'التخصص',role:'مونتير فيديو ومهندس ذكاء اصطناعي',lwa:'واتساب',lmail:'الإيميل',back:'ارجع للفيديوهات'
 };
-const alts=['Zyead Ashraf in a black suit, white shirt and glasses','زياد أشرف ببدلة سوداء وقميص أبيض ونظارة'];
+const alts=['Ziad Ashraf in a black suit, white shirt and glasses','زياد أشرف ببدلة سوداء وقميص أبيض ونظارة'];
 const $=id=>document.getElementById(id),texts=[...document.querySelectorAll('[data-t]')],en=texts.map(e=>e.textContent),btn=$('lang');
 let isAr=false;
 const show=a=>{
  isAr=a;const n=a?1:0,r=document.documentElement;
  r.lang=a?'ar':'en';r.dir=a?'rtl':'ltr';
  texts.forEach((e,i)=>e.textContent=a?ar[e.dataset.t]:en[i]);
- document.title=a?ar.title:'Zyead Ashraf portfolio';
+ document.title=a?ar.title:'Ziad Ashraf portfolio';
  $('me-pic').alt=alts[n];
  btn.textContent=a?'English':'العربية';btn.lang=a?'en':'ar';
  $('wall').innerHTML=videos.map(v=>`<a class="t ${v.c}" href="${v.u}" target="_blank" rel="noopener"><div class="m">${v.i?`<img src="c${v.i}.jpg" alt="">`:''}<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg></div><div class="c"><b>${v.t[n]}</b><span>${v.k[n]}</span></div></a>`).join('');
