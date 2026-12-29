@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Zyead Ashraf portfolio</title>
-<meta name="claude:search" content="A video editor's personal portfolio in English, with a button that switches the whole page to Arabic. A large cut-out portrait stands on a bright blue field, above a mosaic of seven titled tiles, most with cover photos, for podcasts, ads and event coverage that open on Facebook, then contact details. Also called a showreel page or personal website.">
+<meta name="claude:search" content="A video editor and AI engineer's personal portfolio in English, with a button that switches the whole page to Arabic. A large cut-out portrait stands on a bright blue field, above a mosaic of seven titled tiles, most with cover photos, for podcasts, ads and event coverage that open on Facebook, then contact details. Also called a showreel page or personal website.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;800&display=swap">
 <style>
@@ -61,7 +61,7 @@ h2{font-size:clamp(28px,4vw,40px)}
 dl{margin:0}
 dl div{display:flex;justify-content:space-between;gap:16px;padding-block:14px;border-top:2px solid var(--night)}
 dl div:last-child{border-bottom:2px solid var(--night)}
-dt{font-weight:800}dd{margin:0;overflow-wrap:anywhere}dd a{display:inline-block;padding-block:9px;margin-block:-9px;font-weight:500;text-underline-offset:5px}
+dt{font-weight:800}dd{margin:0;overflow-wrap:anywhere;text-align:end}dd a{display:inline-block;padding-block:9px;margin-block:-9px;font-weight:500;text-underline-offset:5px}
 footer{background:var(--night);color:#fff;font-size:14px}
 footer .in{display:flex;justify-content:space-between;align-items:center;min-height:64px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
@@ -84,7 +84,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <div class="stage">
    <div class="say">
     <h1 data-t="h1">I’m Zyead Ashraf, and this is my&nbsp;work</h1>
-    <p data-t="intro">Video editor for podcasts, ads and event coverage. Pick any video and it opens on Facebook.</p>
+    <p data-t="intro">Video editor and AI engineer. I edit podcasts, ads and event coverage. Pick any video and it opens on Facebook.</p>
     <a class="go" href="#work"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><span data-t="go">Watch my work</span></a>
    </div>
    <div class="pic"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><img src="me.webp" id="me-pic" alt="Zyead Ashraf in a black suit, white shirt and glasses"></div>
@@ -101,7 +101,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   <h2 data-t="contact">Get in touch</h2>
   <dl>
    <div><dt data-t="lname">Name</dt><dd data-t="name">Zyead Ashraf</dd></div>
-   <div><dt data-t="lrole">Role</dt><dd data-t="role">Video editor</dd></div>
+   <div><dt data-t="lrole">Role</dt><dd data-t="role">Video editor and AI engineer</dd></div>
    <div><dt data-t="lwa">WhatsApp</dt><dd><a href="https://wa.me/201125663445" target="_blank" rel="noopener" dir="ltr">01125663445</a></dd></div>
    <div><dt data-t="lmail">Email</dt><dd><a href="mailto:ziadss720@gmail.com" dir="ltr">ziadss720@gmail.com</a></dd></div>
   </dl>
@@ -124,10 +124,10 @@ const videos=[
 const ar={
  title:'بورتفوليو زياد أشرف',name:'زياد أشرف',work:'الفيديوهات',nav:'التواصل',
  h1:'أنا زياد أشرف، وده\u00a0شغلي',
- intro:'مونتير فيديو: بودكاست وإعلانات وتغطية فعاليات. اختار أي فيديو وهيفتح معاك على فيسبوك.',
+ intro:'مونتير فيديو ومهندس ذكاء اصطناعي. بعمل مونتاج بودكاست وإعلانات وتغطية فعاليات. اختار أي فيديو وهيفتح معاك على فيسبوك.',
  go:'اتفرج على الشغل',
  note:'سبع أعمال، وكل واحد منهم بيفتح من صفحة صاحبه. أعداد المشاهدات من فيسبوك في ديسمبر 2026.',
- contact:'بياناتي والتواصل',lname:'الاسم',lrole:'التخصص',role:'مونتير فيديو',lwa:'واتساب',lmail:'الإيميل',back:'ارجع للفيديوهات'
+ contact:'بياناتي والتواصل',lname:'الاسم',lrole:'التخصص',role:'مونتير فيديو ومهندس ذكاء اصطناعي',lwa:'واتساب',lmail:'الإيميل',back:'ارجع للفيديوهات'
 };
 const alts=['Zyead Ashraf in a black suit, white shirt and glasses','زياد أشرف ببدلة سوداء وقميص أبيض ونظارة'];
 const $=id=>document.getElementById(id),texts=[...document.querySelectorAll('[data-t]')],en=texts.map(e=>e.textContent),btn=$('lang');
