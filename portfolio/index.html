@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<title>بورتفوليو زياد أشرف</title>
-<meta name="claude:search" content="A personal video portfolio in Egyptian Arabic, laid out right to left. A large cut-out portrait stands on a bright blue field, above a mosaic of seven titled tiles, most with cover photos, for podcasts, ads and event coverage that open on Facebook, then a short details and contact section. Also called a showreel page or personal website.">
+<title>Zyead Ashraf portfolio</title>
+<meta name="claude:search" content="A video editor's personal portfolio in English, with a button that switches the whole page to Arabic. A large cut-out portrait stands on a bright blue field, above a mosaic of seven titled tiles, most with cover photos, for podcasts, ads and event coverage that open on Facebook, then contact details. Also called a showreel page or personal website.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;800&display=swap">
 <style>
@@ -21,6 +21,10 @@ h1,h2{font-weight:800;line-height:1.25;margin:0;text-wrap:balance}
 nav{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
 nav b{font-weight:800}
 nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:10px;font-weight:500;text-decoration:none}
+nav div{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+#lang{min-height:44px;margin-inline-start:8px;padding:0 16px;border:2px solid var(--night);background:none;color:inherit;font:500 16px Alexandria,Tahoma,sans-serif;cursor:pointer}
+#lang:hover{background:var(--night);color:#fff}
+@media(max-width:420px){nav{font-size:15px}nav a{padding-inline:6px}#lang{padding:0 10px;margin-inline-start:4px}}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;gap:12px}
 .say{align-self:center;padding-block:32px 56px}
@@ -76,47 +80,70 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 <body>
 <header class="hero">
  <div class="in">
-  <nav><b>زياد أشرف</b><div><a href="#work">الفيديوهات</a><a href="#me">بياناتي</a></div></nav>
+  <nav><b data-t="name">Zyead Ashraf</b><div><a href="#work" data-t="work">Videos</a><a href="#me" data-t="nav">Contact</a><button id="lang" type="button" lang="ar">العربية</button></div></nav>
   <div class="stage">
    <div class="say">
-    <h1>أنا زياد أشرف، وده&nbsp;شغلي</h1>
-    <p>مونتير فيديو (Video editor): بودكاست وإعلانات وتغطية فعاليات. اختار أي فيديو وهيفتح معاك على فيسبوك.</p>
-    <a class="go" href="#work"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg>اتفرج على الشغل</a>
+    <h1 data-t="h1">I’m Zyead Ashraf, and this is my&nbsp;work</h1>
+    <p data-t="intro">Video editor for podcasts, ads and event coverage. Pick any video and it opens on Facebook.</p>
+    <a class="go" href="#work"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><span data-t="go">Watch my work</span></a>
    </div>
-   <div class="pic"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><img src="me.webp" alt="زياد أشرف ببدلة سوداء وقميص أبيض ونظارة"></div>
+   <div class="pic"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg><img src="me.webp" id="me-pic" alt="Zyead Ashraf in a black suit, white shirt and glasses"></div>
   </div>
  </div>
 </header>
 <main>
  <section id="work"><div class="in">
-  <h2>الفيديوهات</h2>
-  <p>سبع أعمال، وكل واحد منهم بيفتح من صفحة صاحبه. أعداد المشاهدات من فيسبوك في ديسمبر 2026.</p>
+  <h2 data-t="work">Videos</h2>
+  <p data-t="note">Seven projects, each opening on its owner’s page. View counts are from Facebook, December 2026.</p>
   <div class="wall" id="wall"></div>
  </div></section>
  <section id="me"><div class="in">
-  <h2>بياناتي والتواصل</h2>
+  <h2 data-t="contact">Get in touch</h2>
   <dl>
-   <div><dt>الاسم</dt><dd>زياد أشرف</dd></div>
-   <div><dt>التخصص</dt><dd>مونتير فيديو (Video editor)</dd></div>
-   <div><dt>واتساب</dt><dd><a href="https://wa.me/201125663445" target="_blank" rel="noopener" dir="ltr">01125663445</a></dd></div>
-   <div><dt>الإيميل</dt><dd><a href="mailto:ziadss720@gmail.com" dir="ltr">ziadss720@gmail.com</a></dd></div>
+   <div><dt data-t="lname">Name</dt><dd data-t="name">Zyead Ashraf</dd></div>
+   <div><dt data-t="lrole">Role</dt><dd data-t="role">Video editor</dd></div>
+   <div><dt data-t="lwa">WhatsApp</dt><dd><a href="https://wa.me/201125663445" target="_blank" rel="noopener" dir="ltr">01125663445</a></dd></div>
+   <div><dt data-t="lmail">Email</dt><dd><a href="mailto:ziadss720@gmail.com" dir="ltr">ziadss720@gmail.com</a></dd></div>
   </dl>
  </div></section>
 </main>
-<footer><div class="in"><span>بورتفوليو زياد أشرف</span><a href="#work">ارجع للفيديوهات</a></div></footer>
+<footer><div class="in"><span data-t="title">Zyead Ashraf portfolio</span><a href="#work" data-t="back">Back to the videos</a></div></footer>
 <script>
 {
-// t: العنوان، k: النوع والجهة، u: اللينك، c: شكل المربع، i: الغلاف
+// t: title [English, Arabic], k: type and client [English, Arabic], u: link, c: tile style, i: cover
 const videos=[
- {t:'بودكاست الباشمدرس',k:'بودكاست · الباشمدرس في الرياضيات · 9.9 ألف مشاهدة',u:'https://www.facebook.com/share/v/1AbHmXPomk/',c:'blk big',i:2},
- {t:'أفضل غسول بشرة',k:'ريل · د. أحمد العطار',u:'https://www.facebook.com/share/r/1HT9keEM1t/',c:'red tall',i:5},
- {t:'الجامدين مع العطار',k:'بودكاست، الحلقة الأولى · د. أحمد العطار · مليون مشاهدة',u:'https://www.facebook.com/share/v/1EYbMuVmXE/',c:'wide'},
- {t:'أحمد عامر في سوهاج',k:'تغطية فعالية · Daheeh Academy · 14 ألف مشاهدة',u:'https://www.facebook.com/share/v/19C3mwHGgv/',c:'',i:6},
- {t:'خطوة بخطوة نحو القبول الجامعي',k:'بودكاست، الحلقة التالتة · EduCast',u:'https://www.facebook.com/share/v/1G7XYvFUtP/',c:'pale',i:1},
- {t:'كل تفصيلة ليها حكاية',k:'إعلان · AM Filmmaker Studio',u:'https://www.facebook.com/share/v/1DKZsNAAkw/',c:'pale wide',i:3},
- {t:'بطولة أكوا سبورت للسباحة',k:'برومو تغطية · بيت المشاوي',u:'https://www.facebook.com/share/v/1CeyQaqq25/',c:'blk wide'}
+ {t:['El-Bashmodares Podcast','بودكاست الباشمدرس'],k:['Podcast · El-Bashmodares, maths · 9.9K views','بودكاست · الباشمدرس في الرياضيات · 9.9 ألف مشاهدة'],u:'https://www.facebook.com/share/v/1AbHmXPomk/',c:'blk big',i:2},
+ {t:['The Best Face Wash','أفضل غسول بشرة'],k:['Reel · Dr. Ahmed Elattar','ريل · د. أحمد العطار'],u:'https://www.facebook.com/share/r/1HT9keEM1t/',c:'red tall',i:5},
+ {t:['El-Gamdeen with Elattar','الجامدين مع العطار'],k:['Podcast, episode 1 · Dr. Ahmed Elattar · 1M views','بودكاست، الحلقة الأولى · د. أحمد العطار · مليون مشاهدة'],u:'https://www.facebook.com/share/v/1EYbMuVmXE/',c:'wide'},
+ {t:['Ahmed Amer in Sohag','أحمد عامر في سوهاج'],k:['Event coverage · Daheeh Academy · 14K views','تغطية فعالية · Daheeh Academy · 14 ألف مشاهدة'],u:'https://www.facebook.com/share/v/19C3mwHGgv/',c:'',i:6},
+ {t:['Step by Step to University Admission','خطوة بخطوة نحو القبول الجامعي'],k:['Podcast, episode 3 · EduCast','بودكاست، الحلقة التالتة · EduCast'],u:'https://www.facebook.com/share/v/1G7XYvFUtP/',c:'pale',i:1},
+ {t:['Every Detail Has a Story','كل تفصيلة ليها حكاية'],k:['Ad · AM Filmmaker Studio','إعلان · AM Filmmaker Studio'],u:'https://www.facebook.com/share/v/1DKZsNAAkw/',c:'pale wide',i:3},
+ {t:['Aqua Sport Swimming Championship','بطولة أكوا سبورت للسباحة'],k:['Event promo · Beit El Mashawy','برومو تغطية · بيت المشاوي'],u:'https://www.facebook.com/share/v/1CeyQaqq25/',c:'blk wide'}
 ];
-document.getElementById('wall').innerHTML=videos.map(v=>`<a class="t ${v.c}" href="${v.u}" target="_blank" rel="noopener"><div class="m">${v.i?`<img src="c${v.i}.jpg" alt="">`:''}<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg></div><div class="c"><b>${v.t}</b><span>${v.k}</span></div></a>`).join('');
+// The English text is in the HTML; this is the Arabic for each data-t key.
+const ar={
+ title:'بورتفوليو زياد أشرف',name:'زياد أشرف',work:'الفيديوهات',nav:'التواصل',
+ h1:'أنا زياد أشرف، وده\u00a0شغلي',
+ intro:'مونتير فيديو: بودكاست وإعلانات وتغطية فعاليات. اختار أي فيديو وهيفتح معاك على فيسبوك.',
+ go:'اتفرج على الشغل',
+ note:'سبع أعمال، وكل واحد منهم بيفتح من صفحة صاحبه. أعداد المشاهدات من فيسبوك في ديسمبر 2026.',
+ contact:'بياناتي والتواصل',lname:'الاسم',lrole:'التخصص',role:'مونتير فيديو',lwa:'واتساب',lmail:'الإيميل',back:'ارجع للفيديوهات'
+};
+const alts=['Zyead Ashraf in a black suit, white shirt and glasses','زياد أشرف ببدلة سوداء وقميص أبيض ونظارة'];
+const $=id=>document.getElementById(id),texts=[...document.querySelectorAll('[data-t]')],en=texts.map(e=>e.textContent),btn=$('lang');
+let isAr=false;
+const show=a=>{
+ isAr=a;const n=a?1:0,r=document.documentElement;
+ r.lang=a?'ar':'en';r.dir=a?'rtl':'ltr';
+ texts.forEach((e,i)=>e.textContent=a?ar[e.dataset.t]:en[i]);
+ document.title=a?ar.title:'Zyead Ashraf portfolio';
+ $('me-pic').alt=alts[n];
+ btn.textContent=a?'English':'العربية';btn.lang=a?'en':'ar';
+ $('wall').innerHTML=videos.map(v=>`<a class="t ${v.c}" href="${v.u}" target="_blank" rel="noopener"><div class="m">${v.i?`<img src="c${v.i}.jpg" alt="">`:''}<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0v12l10-6z"/></svg></div><div class="c"><b>${v.t[n]}</b><span>${v.k[n]}</span></div></a>`).join('');
+};
+let saved='';try{saved=localStorage.getItem('lang')||''}catch(e){}
+show(saved==='ar');
+btn.addEventListener('click',()=>{show(!isAr);try{localStorage.setItem('lang',isAr?'ar':'en')}catch(e){}});
 }
 </script>
 </body>
